@@ -33,6 +33,10 @@ Sueldo neto: $582.53
 Clasificación salarial: Rango medio
 
 
+## Captura de pantalla del recibo generado
+
+![Recibo generado](recibo.png)
+
 ## Authors
 
 -[@jonatan593](https://github.com/jonatan593)
