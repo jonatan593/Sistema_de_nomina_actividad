@@ -1,4 +1,7 @@
 # Sistema de Nomina Mensual
+## Captura de pantalla del recibo generado
+
+![Recibo generado](recibo.png)
 
 Aplicacion de consola en Python para calcular un rol de pagos mensual con validacion de cedula ecuatoriana, manejo de errores, calculos de ingresos y descuentos, clasificacion salarial y formato a dos decimales.
 
@@ -33,9 +36,6 @@ Sueldo neto: $582.53
 Clasificación salarial: Rango medio
 
 
-## Captura de pantalla del recibo generado
-
-![Recibo generado](recibo.png)
 
 ## Authors
 
