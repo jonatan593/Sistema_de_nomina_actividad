@@ -39,5 +39,5 @@ Clasificación salarial: Rango medio
 
 ## Authors
 
--[@jonatan593](https://github.com/jonatan593)
+- [@jonatan593](https://github.com/jonatan593)
 
