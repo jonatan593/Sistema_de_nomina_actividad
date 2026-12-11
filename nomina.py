@@ -108,8 +108,16 @@ while True:
 #CALCULO NOMINA
 valor_hora = sueldo_base / 240
 pago_horas_extra = horas_extra * valor_hora * 1.5
-total_ingresos = sueldo_base + pago_horas_extra + bono
+total_ingresos1 = sueldo_base + pago_horas_extra + bono             # INGRESOS SIN FONDO DE RESERVA (BASE PARA FONDOS E IESS)
 
+#FONDOS DE RESERVA (8.33 % SOBRE LOS INGRESOS ANTES DE DESCUENTOS)
+respuesta = input("¿El empleado acumula Fondos de Reserva? (s/n): ").lower().strip()
+if respuesta in ["s", "si", "sí"]:
+    fondo_reserva = 0
+else:
+    fondo_reserva = total_ingresos1 * 0.0833
+
+total_ingresos = sueldo_base + pago_horas_extra + bono + fondo_reserva    
 while True:
     try:
         anticipos = float(input("Anticipos O Préstamos A Descontar (USD): "))
@@ -122,7 +130,7 @@ while True:
     except ValueError:
         print("Error: Ingrese Un Numero Valido De Los Anticipos.")
 
-aporte_iess = total_ingresos * 0.0945
+aporte_iess = total_ingresos1 * 0.0945                         # SE CAMBIA LA VARIABLE PORQUE EL IESS NO SE DESCUENTA DE LOS FONDOS
 total_descuentos = aporte_iess + anticipos
 sueldo_neto = total_ingresos - total_descuentos
 
@@ -144,6 +152,7 @@ print("*************************************************")
 print(f"SUELDO BASE:       $ {sueldo_base:.2f}")
 print(f"HORAS EXTRA ({horas_extra}): $ {pago_horas_extra:.2f}")
 print(f"BONO ADICIONAL:    $ {bono:.2f}")
+print(f"FONDO RESERVA:    $ {fondo_reserva:.2f}")
 print(f"TOTAL DE INGRESOS:    $ {total_ingresos:.2f}")
 print("*************************************************")
 print(f"APORTE AL IESS (9.45%): $ {aporte_iess:.2f}")
